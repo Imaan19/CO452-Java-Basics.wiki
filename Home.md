@@ -8,3 +8,7 @@ Welcome to the CO452-Java-Basics wiki!
 
 ![Cropped Terminal of Removal of 2 songs](https://user-images.githubusercontent.com/114931648/199777492-507b148e-006e-4fc7-86e0-36508ff480c2.png)
 
+#Evaluation
+
+- Firstly list of songs were not printing. I then had to go to my Song.java code and make the variables for the class for example name, play count and artist name then it managed to work. 
+- Condition for printing a list of songs over a given number of plays was not working I was struggling on.
